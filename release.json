@@ -1,27 +1,27 @@
 {
   "windows": {
-    "version": "0.1.30",
-    "url": "https://github.com/KhaJehAmiri/vpnai-releases/releases/download/v0.1.30/VPNAI-Setup-0.1.30.exe",
-    "sha256": "f59e37dfe512d2268d13f6774cc6739a6d2c4684172066e4141ca33e7d76f88e"
+    "version": "0.1.31",
+    "url": "https://github.com/KhaJehAmiri/vpnai-releases/releases/download/v0.1.31/VPNAI-Setup-0.1.31.exe",
+    "sha256": "8ac98a66deac35c3c4adaf972bceeebf47715a9ce70772c175b4dd3ceacc4997"
   },
   "android": {
-    "version": "0.1.30",
-    "url": "https://github.com/KhaJehAmiri/vpnai-releases/releases/download/v0.1.30/VPNAI-0.1.30-arm64.apk",
-    "sha256": "19c42248a9eb607cbeb5ac48e2ada010f533b16a20102006fba2d3f3d31e7b14"
+    "version": "0.1.31",
+    "url": "https://github.com/KhaJehAmiri/vpnai-releases/releases/download/v0.1.31/VPNAI-0.1.31-arm64.apk",
+    "sha256": "86039040e9905965a369bf32d66a4b3afa3dd7ad4fb7399faf304712bfefde22"
   },
   "android-x64": {
-    "version": "0.1.30",
-    "url": "https://github.com/KhaJehAmiri/vpnai-releases/releases/download/v0.1.30/VPNAI-0.1.30-x64.apk",
-    "sha256": "b8734783ab89ff691a1b33d28c76a568e005a65af8e0cc7727ebcd407d397319"
+    "version": "0.1.31",
+    "url": "https://github.com/KhaJehAmiri/vpnai-releases/releases/download/v0.1.31/VPNAI-0.1.31-x64.apk",
+    "sha256": "860e85f3fb0d3d3146a78b0e250cfac7a431beb49da8bf3dee8c53e3371e414d"
   },
   "android-v7a": {
-    "version": "0.1.30",
-    "url": "https://github.com/KhaJehAmiri/vpnai-releases/releases/download/v0.1.30/VPNAI-0.1.30-v7a.apk",
-    "sha256": "9dd9a33d0930b7962bc02e5664a9b3edfcd033434686ecbd10db6b67c0460142"
+    "version": "0.1.31",
+    "url": "https://github.com/KhaJehAmiri/vpnai-releases/releases/download/v0.1.31/VPNAI-0.1.31-v7a.apk",
+    "sha256": "9a7e603728424981e79f33204459530d7d5c25d86e550fe09f4b645e20c784ff"
   },
   "linux": {
-    "version": "0.1.30",
-    "url": "https://github.com/KhaJehAmiri/vpnai-releases/releases/download/v0.1.30/VPNAI-0.1.30-linux-x64.tar.gz",
-    "sha256": "21aedf0dee0af478c0b9de8490dac6f8d58facb42a03a268dd4ead670024cc35"
+    "version": "0.1.31",
+    "url": "https://github.com/KhaJehAmiri/vpnai-releases/releases/download/v0.1.31/VPNAI-0.1.31-linux-x64.tar.gz",
+    "sha256": "f5421f22d9abc5008ffe84b9591644dbcfb64406b0d026e703741f6a1225fe17"
   }
 }
